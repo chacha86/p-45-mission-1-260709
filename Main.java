@@ -1,19 +1,12 @@
 public class Main {
-    private static void printFizzBuzz(int i) {
-        if (i % 3 == 0 && i % 5 == 0)
-            System.out.println("FizzBuzz");
-        else if (i % 3 == 0)
-            System.out.println("Fizz");
-        else if (i % 5 == 0)
-            System.out.println("Buzz");
-        else
-            System.out.println(i);
-    }
-    
     public static void main(String[] args) {
-        for(int i = 1; i <= 100; i++) printFizzBuzz(i);
+        String name = "김재철";
+        int age = 34;
         
-        int i = 1;
-        while(i <= 100) printFizzBuzz(i++);
+        System.out.println("안녕하십니까, 강사님.");
+        System.out.println("저는 " + name + "(이)라고 합니다.");
+        
+        System.out.println("올해 " + age + "세입니다.");
+        System.out.println("적지 않은 기간동안, 부디 잘 부탁드립니다.");
     }
 }
