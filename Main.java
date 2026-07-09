@@ -1,20 +1,13 @@
 public class Main {
     public static void main(String[] args) {
-        int isFizz = 0;
-        int isBuzz = 0;
 
-        String fizz = "Fizz";
-        String buzz = "Buzz";
-
-        for (int i = 1; i < 101; i++) {
-            isFizz = i % 3 == 0 ? 1 : 0;
-            isBuzz = i % 5 == 0 ? 1 : 0;
-            if ((isFizz | isBuzz) == 0) {
-                System.out.println(i + "");
-                continue;
-            }
-            System.out.println(fizz.repeat(isFizz) + buzz.repeat(isBuzz));
-
+        for (int i = 1; i <= 100; i++) {
+            String out = "";
+            if (i % 3 == 0)
+                out += "Fizz";
+            if (i % 5 == 0)
+                out += "Buzz";
+            System.out.println(out.isEmpty() ? i : out);
         }
     }
 }
